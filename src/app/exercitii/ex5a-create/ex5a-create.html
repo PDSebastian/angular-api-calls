@@ -1,0 +1,9 @@
+<input [value]="firstName()" (input)="firstName.set($any($event.target).value)" />
+<input [value]="lastName()" (input)="lastName.set($any($event.target).value)" />
+<input type="email" [value]="email()" (input)="email.set($any($event.target).value)" />
+<input type="number" [value]="age()" (input)="age.set($any($event.target).valueAsNumber)" />
+<button (click)="create()">Creează</button>
+
+@if (created(); as u) {
+  <p>Creat: {{ u.firstname}} {{ u.lastname }} ({{ u.id }})</p>
+}

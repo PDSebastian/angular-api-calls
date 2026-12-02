@@ -1,1 +1,10 @@
-<p>Exercițiul 6a: de rezolvat</p>
+<p>{{ users().length }}</p>
+
+<ul>
+  @for (u of users(); track u.id) {
+    <li>
+      {{ u.firstName }} {{ u.lastName }}
+      <button (click)="deleteUser(u.id)">Șterge</button>
+    </li>
+  }
+</ul>>

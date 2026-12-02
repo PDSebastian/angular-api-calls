@@ -1,1 +1,8 @@
-<p>Exercițiul 7c: de rezolvat</p>
+<button (click)="reload()">Reîncarcă</button>
+<p>Joburi: {{ jobs().length }}</p>
+
+<ul>
+  @for (j of jobs(); track j.jobId ?? j.id ?? $index) {
+    <li>{{ j.type }}: {{ getStatusName(j.status) }}</li>
+  }
+</ul>

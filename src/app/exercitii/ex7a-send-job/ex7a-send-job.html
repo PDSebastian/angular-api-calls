@@ -1,1 +1,6 @@
-<p>Exercițiul 7a: de rezolvat</p>
+<input [value]="type()" (input)="type.set($any($event.target).value)" />
+<button (click)="sendJob()">Trimite</button>
+
+@if (jobId()) {
+  <p>Job: {{ jobId() }}</p>
+}

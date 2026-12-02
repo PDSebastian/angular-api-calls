@@ -1,1 +1,8 @@
-<p>Exercițiul 5e: de rezolvat</p>
+<input [value]="firstName()" (input)="firstName.set($any($event.target).value)" />
+<input [value]="email()" (input)="email.set($any($event.target).value)" />
+<button (click)="save()">Salvează</button>
+
+@if (statusText()) {
+  <p>{{statusText()}}</p>
+}
+

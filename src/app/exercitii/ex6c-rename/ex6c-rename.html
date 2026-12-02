@@ -1,1 +1,14 @@
-<p>Exercițiul 6c: de rezolvat</p>
+<ul>
+  @for (u of users(); track u.id) {
+    <li>
+      {{ u.firstName }} {{ u.lastName }}
+      <button (click)="selectUser(u)">Alege</button>
+    </li>
+  }
+</ul>
+@if (selectedUser() !== null) {
+  <div>
+    <input [value]="newFirstName()" (input)="newFirstName.set($any($event.target).value)" />
+    <button (click)="saveName()">Salvează</button>
+  </div>
+}

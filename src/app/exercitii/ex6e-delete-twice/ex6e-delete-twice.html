@@ -1,1 +1,14 @@
-<p>Exercițiul 6e: de rezolvat</p>
+<button (click)="reloadList()">Reîncarcă lista</button>
+
+<ul>
+  @for (u of users(); track u.id) {
+    <li>
+      {{ u.firstName }} {{ u.lastName }}
+      <button (click)="deleteTwice(u.id)">Șterge</button>
+    </li>
+  }
+</ul>
+
+@for (line of logs(); track $index) {
+  <p>{{ line }}</p>
+}

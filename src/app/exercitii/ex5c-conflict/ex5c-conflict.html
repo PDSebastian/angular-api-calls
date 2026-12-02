@@ -1,1 +1,6 @@
-<p>Exercițiul 5c: de rezolvat</p>
+<input [value]="email()" (input)="email.set($any($event.target).value)" />
+<button (click)="create()">Creează</button>
+
+@if (conflict()) {
+  <p style="color: red">{{ conflict() }}</p>
+}

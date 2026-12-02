@@ -1,1 +1,14 @@
-<p>Exercițiul 5b: de rezolvat</p>
+<input [value]="firstname()" (input)="firstname.set($any($event.target).value)" />
+<input [value]="email()" (input)="email.set($any($event.target).value)" />
+<button (click)="submit()">Trimite</button>
+
+@if (message()) {
+  <div style="color: red">
+    <p>{{ message() }}</p>
+    <ul>
+      @for (d of details(); track d) {
+        <li>{{ d }}</li>
+      }
+    </ul>
+  </div>
+}

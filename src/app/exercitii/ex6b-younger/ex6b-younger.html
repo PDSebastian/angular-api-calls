@@ -1,1 +1,8 @@
-<p>Exercițiul 6b: de rezolvat</p>
+<ul>
+  @for (u of users(); track u.id) {
+    <li>
+      {{ u.firstName }} {{ u.lastName }}, {{ u.age }} ani
+      <button [disabled]="u.age <= 1" (click)="makeYounger(u)">-1 an</button>
+    </li>
+  }
+</ul>

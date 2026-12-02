@@ -1,1 +1,12 @@
-<p>Exercițiul 5d: de rezolvat</p>
+<p>Utilizatori: {{ users().length }}</p>
+
+<input [value]="firstName()" (input)="firstName.set($any($event.target).value)" />
+<input [value]="lastName()" (input)="lastName.set($any($event.target).value)" />
+<input [value]="email()" (input)="email.set($any($event.target).value)" />
+<button (click)="add()">Adaugă</button>
+
+<ul>
+  @for (u of users(); track u.id) {
+    <li>{{ u.firstName }} {{ u.lastName }}</li>
+  }
+</ul>
